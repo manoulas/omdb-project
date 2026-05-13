@@ -1,0 +1,13 @@
+header, nav, main, section, footer {
+  display: flex; justify-content: center;
+}
+section p {
+  text-align: center;
+}
+nav div {
+  display: flex;
+  justify-content: center;
+}
+#textInput{
+  width: 100%;
+}
